@@ -1674,6 +1674,45 @@
         }
     },
     {
+        "module": "ohos.arkui.advanced.SegmentButtonV2",
+        "library": {
+            "android": [
+                "lib/util/ace_util_plugin_android.jar",
+                "lib/advanced/segmentbuttonv2/arch_type/libarkui_advanced_segmentbuttonv2.so",
+                "lib/multimodalinput_keycode/arch_type/libmultimodalinput_keycode.so",
+                "lib/i18n/ace_i18n_plugin_android.jar",
+                "lib/util/arch_type/libutil.so",
+                "lib/i18n/arch_type/libi18n.so",
+                "lib/intl/arch_type/libintl.so",
+                "lib/symbol/arch_type/libarkui_symbol.so",
+                "lib/arkui/arch_type/libarkui_uimaterial.so",
+                "lib/device_info/arch_type/libdeviceinfo.so",
+                "lib/dynamiclayout/arch_type/libarkui_dynamiclayout.so"
+            ],
+            "ios": [
+                "xcframework/build_modes/libarkui_advanced_segmentbuttonv2.xcframework",
+                "xcframework/build_modes/libmultimodalinput_keycode.xcframework",
+                "xcframework/build_modes/libutil.xcframework",
+                "xcframework/build_modes/libi18n.xcframework",
+                "xcframework/build_modes/libintl.xcframework",
+                "xcframework/build_modes/libarkui_symbol.xcframework",
+                "xcframework/build_modes/libarkui_uimaterial.xcframework",
+                "xcframework/build_modes/libdeviceinfo.xcframework",
+                "xcframework/build_modes/libarkui_dynamiclayout.xcframework"
+            ]
+        },
+        "deps": {
+            "android": [
+                "engine/third_party/openssl/crypto",
+                "engine/third_party/xml2"
+            ],
+            "ios": [
+                "engine/third_party/openssl/crypto",
+                "engine/third_party/xml2"
+            ]
+        }
+    },
+    {
         "module": "ohos.arkui.advanced.SubHeader",
         "library": {
             "android": [
