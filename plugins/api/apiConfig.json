@@ -1634,6 +1634,29 @@
         }
     },
     {
+        "module": "ohos.arkui.advanced.DatePickerComponent",
+        "library": {
+            "android": [
+                "lib/advanced/datepickercomponent/arch_type/libarkui_advanced_datepickercomponent.so",
+                "lib/datepicker/arch_type/libarkui_datepicker.so",
+                "lib/i18n/arch_type/libi18n.so",
+                "lib/intl/arch_type/libintl.so",
+                "lib/i18n/ace_i18n_plugin_android.jar",
+                "lib/intl/ace_intl_plugin_android.jar"
+            ],
+            "ios":[
+                "xcframework/build_modes/libarkui_advanced_datepickercomponent.xcframework",
+                "xcframework/build_modes/libarkui_datepicker.xcframework",
+                "xcframework/build_modes/libi18n.xcframework",
+                "xcframework/build_modes/libintl.xcframework"
+            ]
+        },
+        "deps": {
+            "android": [],
+            "ios": []
+        }
+    },
+    {
         "module": "ohos.arkui.advanced.SegmentButton",
         "library": {
             "android": [
