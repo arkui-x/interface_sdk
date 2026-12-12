@@ -80,6 +80,8 @@ action("assemble_openharmony_ets") {
   _systemapi_tool = "//interface/sdk-js/build-tools/delete_systemapi_plugin.js"
   _build_sdk_path = "$root_build_dir/ohos_ets"
   _declarations_transform_tool = "//interface/sdk/openharmony/transform_declarations.js"
+  _annotation_tool = "//interface/sdk-js/build-tools/adjust_api_annotation.js"
+  _component_remove_list = "//interface/sdk-js/remove_list.json"
   inputs = [
     _api_out,
     _arkts_out,
@@ -91,6 +93,8 @@ action("assemble_openharmony_ets") {
     _node_js,
     _systemapi_tool,
     _declarations_transform_tool,
+    _annotation_tool,
+    _component_remove_list,
   ]
   args = [
     "--api",
@@ -131,6 +135,10 @@ action("assemble_openharmony_ets") {
     "${include_system_api}",
     "--declarations-transform-tool",
     rebase_path(_declarations_transform_tool, root_build_dir),
+    "--annotation-tool",
+    rebase_path(_annotation_tool, root_build_dir),
+    "--component-remove-list",
+    rebase_path(_component_remove_list, root_build_dir),
   ]
   outputs = [
     "$target_gen_dir/ets",
