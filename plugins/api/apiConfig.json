@@ -1623,6 +1623,35 @@
         }
     },
     {
+        "module": "ohos.arkui.advanced.DialogV2",
+        "library": {
+            "android": [
+                "lib/advanced/dialogv2/arch_type/libarkui_advanced_dialogv2.so",
+                "lib/display/arch_type/libdisplay.so",
+                "lib/hilog/arch_type/libhilog.so",
+                "lib/measure/arch_type/libmeasure.so",
+                "lib/multimodalinput_keycode/arch_type/libmultimodalinput_keycode.so",
+                "lib/checkbox/arch_type/libarkui_checkbox.so",
+                "lib/radio/arch_type/libarkui_radio.so",
+                "lib/dialog/arch_type/libarkui_dialog.so"
+            ],
+            "ios": [
+                "xcframework/build_modes/libarkui_advanced_dialogv2.xcframework",
+                "xcframework/build_modes/libdisplay.xcframework",
+                "xcframework/build_modes/libhilog.xcframework",
+                "xcframework/build_modes/libmeasure.xcframework",
+                "xcframework/build_modes/libmultimodalinput_keycode.xcframework",
+                "xcframework/build_modes/libarkui_checkbox.xcframework",
+                "xcframework/build_modes/libarkui_radio.xcframework",
+                "xcframework/build_modes/libarkui_dialog.xcframework"
+            ]
+        },
+        "deps": {
+            "android": [],
+            "ios": []
+        }
+    },
+    {
         "module": "ohos.arkui.advanced.SegmentButton",
         "library": {
             "android": [
