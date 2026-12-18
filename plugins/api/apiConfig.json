@@ -1807,6 +1807,54 @@
         }
     },
     {
+        "module": "ohos.arkui.advanced.ToolBarV2",
+        "library": {
+            "android": [
+                "lib/advanced/toolbarv2/arch_type/libarkui_advanced_toolbarv2.so",
+                "lib/hilog/arch_type/libhilog.so",
+                "lib/symbol/arch_type/libarkui_symbol.so",
+                "lib/arkui/arch_type/libarkui_uimaterial.so",
+                "lib/dynamiclayout/arch_type/libarkui_dynamiclayout.so"
+            ],
+            "ios": [
+                "xcframework/build_modes/libarkui_advanced_toolbarv2.xcframework",
+                "xcframework/build_modes/libhilog.xcframework",
+                "xcframework/build_modes/libarkui_symbol.xcframework",
+                "xcframework/build_modes/libarkui_uimaterial.xcframework",
+                "xcframework/build_modes/libarkui_dynamiclayout.xcframework"
+            ]
+        },
+        "deps": {
+            "android": [],
+            "ios": []
+        }
+    },
+    {
+        "module": "ohos.arkui.advanced.ToolBarContainer",
+        "library": {
+            "android": [
+                "lib/advanced/toolbarcontainer/arch_type/libarkui_advanced_toolbarcontainer.so",
+                "lib/advanced/toolbarv2/arch_type/libarkui_advanced_toolbarv2.so",
+                "lib/hilog/arch_type/libhilog.so",
+                "lib/symbol/arch_type/libarkui_symbol.so",
+                "lib/arkui/arch_type/libarkui_uimaterial.so",
+                "lib/dynamiclayout/arch_type/libarkui_dynamiclayout.so"
+            ],
+            "ios": [
+                "xcframework/build_modes/libarkui_advanced_toolbarcontainer.xcframework",
+                "xcframework/build_modes/libarkui_advanced_toolbarv2.xcframework",
+                "xcframework/build_modes/libhilog.xcframework",
+                "xcframework/build_modes/libarkui_symbol.xcframework",
+                "xcframework/build_modes/libarkui_uimaterial.xcframework",
+                "xcframework/build_modes/libarkui_dynamiclayout.xcframework"
+            ]
+        },
+        "deps": {
+            "android": [],
+            "ios": []
+        }
+    },
+    {
         "module": "ohos.arkui.advanced.Filter",
         "library": {
             "android": [
